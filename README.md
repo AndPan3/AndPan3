@@ -4,6 +4,21 @@
 
 I really like cats and I'm employed!
 
+Uhh I can code in Python, HTML and CSS quite well.
+
+And I'm somewhere between beginner and intermediate in JS.
+
+I'm cool.. trust me!
+
+I'm learning C++ (a bit) and I know how to print something in Mindf**k
+
+```brainfuck
++++++[>+++++++++++++<-]>++.
+>++++++++[>++++++++<-]>+.
+>++++++++++[>++++++++<-]>++++.
+```
+
+``` meow
              .. 
             //\\.                              ..            
            `/@@.\\                          /.//\\         
@@ -22,6 +37,7 @@ I really like cats and I'm employed!
            ``@@@@@\....@`...\`@@....%@..@@@@@@@\\`
            ``@@@@@@@@@@@\\.///@@@@@@@@@@@@@@@@@@``           
             @@@@@@@@@@@@@@ *@@@@@@@@@@@@@@@@@@@@=   
+```
 
 [![Hex Clock: listed on Ext Ops Panel](https://extops.dev/extensions/oacmnnhcgjciknlpeigdecjhmcppjnkm/banner/insignia/wide-dark.svg)](https://extops.dev/extensions/oacmnnhcgjciknlpeigdecjhmcppjnkm)
 
