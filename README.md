@@ -16,8 +16,8 @@ I'm learning C++ (a bit) and I know how to print something in Brainf**k
 
 ```brainfuck
 +++++[>+++++++++++++<-]>++.
->++++++++[>++++++++<-]>+.
->++++++++++[>++++++++<-]>++++.
+--.
++++++++++++++++++++.
 ```
 
 ``` meow
