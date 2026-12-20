@@ -19,6 +19,9 @@ I'm learning C++ (a bit) and I know how to print something in Brainf**k
 --.
 +++++++++++++++++++.
 ```
+<sub>Someone asked me if I'm really employed in idk Computer branche I guess? Like yes I will be an apprentice SWE at a FAANG company.</sub>
+
+<sub>Note: Informatiker EFZ Fachrichtung Applikationsentwicklung inkl. BM mit Lehrstart August 2027.</sub>
 
 ``` meow
              .. 
