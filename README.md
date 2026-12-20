@@ -12,7 +12,7 @@ And I'm somewhere between beginner and intermediate in JS.
 
 I'm cool.. trust me!
 
-I'm learning C++ (a bit) and I know how to print something in Mindf**k
+I'm learning C++ (a bit) and I know how to print something in Brainf**k
 
 ```brainfuck
 +++++[>+++++++++++++<-]>++.
