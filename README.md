@@ -21,8 +21,8 @@ I'm learning C++ (a bit) and I know how to print something in Brainf**k
 ```
 
 ```txt
-Someone asked me if I'm really employed in idk Computer branche I guess? Like yes I will be an apprentice SWE at a FAANG company.
-Note: Informatiker EFZ Fachrichtung Applikationsentwicklung inkl. BM mit Lehrstart August 2027.
+Someone asked me if I'm really employed in the tech industry? Like yes I will be an apprentice SWE at a FAANG company.
+Note: Informatiker EFZ Fachrichtung Applikationsentwicklung inkl. BM mit Lehrstart August 2027. And im not employed.. YET but like you get me with aesthetic reasons.. right?
 ```
 
 ```txt
