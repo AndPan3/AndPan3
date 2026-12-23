@@ -25,6 +25,12 @@ Someone asked me if I'm really employed in idk Computer branche I guess? Like ye
 Note: Informatiker EFZ Fachrichtung Applikationsentwicklung inkl. BM mit Lehrstart August 2027.
 ```
 
+```txt
+As far as projects uhh I have some
+Like for example a Geospatial python library and a clock
+uhh just click on the "repositories button"...
+```
+
 ``` meow
              .. 
             //\\.                              ..            
